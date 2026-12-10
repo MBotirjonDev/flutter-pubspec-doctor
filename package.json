@@ -1,0 +1,11 @@
+{
+  "name": "flutter-pubspec-doctor",
+  "version": "0.1.0",
+  "description": "Health check for Flutter pubspec.yaml: unused and undeclared packages, any versions, missing assets, SDK constraints. Zero dependencies.",
+  "bin": { "flutter-pubspec-doctor": "skills/flutter-pubspec-doctor/scripts/pubspec-doctor.cjs" },
+  "scripts": { "test": "node --test tests/doctor.test.cjs", "package:skill": "node scripts/package-skill.cjs" },
+  "files": ["skills/", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "keywords": ["flutter", "dart", "pubspec", "dependencies", "agent-skill", "claude-code"],
+  "license": "MIT"
+}

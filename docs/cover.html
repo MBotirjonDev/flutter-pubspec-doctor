@@ -1,0 +1,21 @@
+<html><body style="margin:0;width:1280px;height:720px;background:#0b1220;font-family:Helvetica,Arial,sans-serif;color:#e2e8f0;padding:48px;box-sizing:border-box">
+<div style="font-size:54px;font-weight:800;color:#38bdf8">Flutter Pubspec Doctor</div>
+<div style="font-size:26px;color:#94a3b8;margin:6px 0 24px">Real run on LocalSend: pubspec health 66/100, 4 findings</div>
+<pre style="background:#020617;border:1px solid #1e293b;border-radius:12px;padding:24px;font-size:16px;line-height:1.3;color:#cbd5e1;margin:0;white-space:pre-wrap">pubspec health: 66/100  (localsend_app; 58 deps, 10 dev)
+
+[P01] WARN  Unused dependency  (pubspec.yaml:30)
+  "freezed_annotation" is under dependencies but no file in lib/ or bin/ imports it.
+  Fix: Remove "freezed_annotation" if nothing uses it (check generated code, build.yaml and platform code first).
+
+[P01] WARN  Unused dependency  (pubspec.yaml:42)
+  "mime" is under dependencies but no file in lib/ or bin/ imports it.
+  Fix: Remove "mime" if nothing uses it (check generated code, build.yaml and platform code first).
+
+[P05] ERROR  Unconstrained dependency version  (pubspec.yaml:60)
+  "shared_preferences_platform_interface" has version "any"; any future major release can break your build.
+  Fix: Pin a range, for example "shared_preferences_platform_interface: ^&lt;current version>" (see pubspec.lock).
+
+[P05] ERROR  Unconstrained dependency version  (pubspec.yaml:84)
+  "mockito" has version "any"; any future major release can break your build.
+  Fix: Pin a range, for example "mockito: ^&lt;current version>" (see pubspec.lock).</pre>
+</body></html>
